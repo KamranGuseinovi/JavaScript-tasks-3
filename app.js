@@ -36,3 +36,27 @@ while(i < ulduz.length){
     i++
 }
 */
+// ------------------------TASK 4
+/*
+let eded = Number(prompt("ededi daxil et"))
+let quvvet = Number(prompt("quvveti daxil et"))
+let hasil = 1
+let i = 1
+for(i; i<=quvvet; i++){
+    hasil = hasil * eded 
+}console.log(hasil)
+*/
+// -----------------------TASK 5
+/*
+let eded = Number(prompt("ededi daxil edin"))
+let i = 0
+let result = 0
+while(eded<100 || eded>999){
+    eded=Number(prompt("ededi duzgun daxil et 99-999"))
+}
+while( eded >= 100){
+    eded-=13
+    console.log(eded)
+    i++
+}console.log("son deyer "+eded+" addim-"+i)
+*/
