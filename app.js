@@ -25,5 +25,14 @@ for(i ; i <= eded ; i++){
 console.log(cem)
 */
 // --------------------------------------------TASK 3
+/*
+let ulduz = prompt("daxil edin")
+let i = 0
+let result = ""
 
-let
+while(i < ulduz.length){
+    result += ulduz[i]
+    console.log(result)
+    i++
+}
+*/
