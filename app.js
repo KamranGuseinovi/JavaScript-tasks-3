@@ -60,3 +60,33 @@ while( eded >= 100){
     i++
 }console.log("son deyer "+eded+" addim-"+i)
 */
+// ------------------------------TASK 6
+/*
+let ad = String(prompt("adinizi qeyd edin"))
+let eded = Number(prompt("ededi qeyd edin"))
+let i = 1
+while( i <= eded){
+    console.log( i + ". Salam, " + ad)
+    i++
+}
+*/
+// ---------------------TASK 7
+/*
+let eded = 95
+let i = 15
+while( i <= eded){
+    console.log(i)
+    i+=10
+}
+*/
+// ------------------------TASK 8
+/*
+let eded = 98
+let i = 10
+let cem = 0
+while( i <= 98){
+    cem+=i
+    i+=2
+}console.log(cem)
+*/
+// -------------------------------TASK 9
