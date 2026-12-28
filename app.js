@@ -90,3 +90,60 @@ while( i <= 98){
 }console.log(cem)
 */
 // -------------------------------TASK 9
+/*
+let eded = Number(prompt("ededi daxil ele"))
+let i = 10
+let cem = 0
+let say = 0
+while (i<=99){
+    if( i % eded === 0){
+        console.log(i)
+        say++
+        cem+=i
+    }
+    i++
+    
+}console.log(`Sayi: ${say} , Cemi ${cem}`)
+*/
+// ----------------------------------TASK 10
+/*
+let eded= Number(prompt("ededi daxil et"))
+while(eded >= 0){
+    if(eded % 2 === 0){
+        console.log(eded)
+    }
+    eded--
+}
+*/
+// ---------------------TASK 11
+
+//                                    YAZA BILMEDIM!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+// ------------------------TASK 12
+/*
+let ad = prompt("adinizi daxil edin:")
+while (ad === "") {
+    alert("ad boş ola bilmez") 
+    ad = prompt("adinizi yenidən daxil edin:")
+}
+if (ad === null) {
+    console.log("Ləğv edildi")
+} else {
+    console.log(`Xoş gəldin, ${ad}!`)
+}
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
