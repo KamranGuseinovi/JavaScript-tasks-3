@@ -132,9 +132,28 @@ if (ad === null) {
     console.log(`Xoş gəldin, ${ad}!`)
 }
 */
-
-
-
+// -----------------------------TASK 13
+/*
+let eded = 15
+let i = 1
+let hasil = 1
+for( i; i <= 15 ; i+=2){
+    hasil*=i
+}console.log(hasil)
+*/
+// ----------------------------TASK 14
+/*
+let metn = prompt("Metni daxil edin")
+let yeniMetn = ""
+let i = 0
+for( i; i< metn.length; i++){
+    if( metn[i] === " "){
+        yeniMetn += "-"
+    }else {
+        yeniMetn+=metn[i]
+    }
+}console.log(yeniMetn)
+*/
 
 
 
